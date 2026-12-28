@@ -1,0 +1,16 @@
+[project]
+name = "gpx-fueling-agent"
+version = "0.1.0"
+description = "Fueling and hydration planning from a GPX route, for trail running at altitude"
+requires-python = ">=3.11"
+dependencies = ["gpxpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
